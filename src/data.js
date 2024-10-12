@@ -748,3 +748,9 @@ export const ironclad = [
     keywords: ["Block"],
   },
 ];
+
+export const silent = [];
+export const defect = [];
+export const watcher = [];
+export const colorless = [];
+export const curses = [];
