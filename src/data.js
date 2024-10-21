@@ -116,9 +116,9 @@ export const ironclad = [
     rarity: "Common",
     type: "Attack",
     cost: 1,
-    imageSrc: "assets/IronBlade.webp",
+    imageSrc: "assets/IronWave.webp",
     upgradedCost: 1,
-    upgradedImageSrc: "assets/IronBladePlus.webp",
+    upgradedImageSrc: "assets/IronWavePlus.webp",
     keywords: ["Block"],
   },
   {
