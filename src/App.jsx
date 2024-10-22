@@ -21,7 +21,11 @@ const App = () => {
     <div className="app">
       <ColorList toggleColor={toggleColor} />
       <SortSelections toggleSort={toggleSort} toggleUpgrades={toggleUpgrades} />
-      <CardList color={color} sortOption={sortOption} />
+      <CardList
+        color={color}
+        sortOption={sortOption}
+        isUpgradeCards={isUpgradeCards}
+      />
     </div>
   );
 };

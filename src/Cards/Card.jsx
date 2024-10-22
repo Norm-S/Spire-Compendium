@@ -1,4 +1,5 @@
 const Card = ({
+  isUpgradeCards,
   card: {
     id,
     rarity,
@@ -11,7 +12,11 @@ const Card = ({
   },
 }) => (
   <li className="card">
-    <img src={`src/${imageSrc}`} alt={id} />
+    {isUpgradeCards && upgradedImageSrc ? (
+      <img src={`src/${upgradedImageSrc}`} alt={id} />
+    ) : (
+      <img src={`src/${imageSrc}`} alt={id} />
+    )}
   </li>
 );
 export default Card;
