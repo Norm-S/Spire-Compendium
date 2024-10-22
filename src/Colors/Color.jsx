@@ -2,9 +2,9 @@ const Color = ({ toggle, toggleColor }) => {
   const option = toggle.key;
 
   return (
-    <div>
+    <li>
       <button onClick={() => toggleColor(option)}>{toggle.display}</button>
-    </div>
+    </li>
   );
 };
 
