@@ -5,25 +5,36 @@ import CardList from "./Cards/CardList";
 import SortSelections from "./SortSelections/SortSelections";
 
 const App = () => {
-  const [color, setColor] = useState(null);
-
-  /* const [cards, setCards] = useState([]); */
-  const [sortOption, setSortOption] = useState([]);
+  const [color, setColor] = useState("red");
+  const [sortOption, setSortOption] = useState("rarity");
+  const [isToggled, setIsToggled] = useState(false);
   const [isUpgradeCards, setIsUpgradeCards] = useState(false);
 
   const toggleColor = (selectedColor) => setColor(selectedColor);
 
-  const toggleSort = (selectedSort) => setSortOption(selectedSort);
+  const toggleSort = (selectedSort) => {
+    if (selectedSort === sortOption) {
+      setIsToggled(!isToggled);
+    } else {
+      setIsToggled(false);
+    }
+    setSortOption(selectedSort);
+  };
 
   const toggleUpgrades = () => setIsUpgradeCards(!isUpgradeCards);
 
   return (
     <div className="app">
       <ColorList toggleColor={toggleColor} />
-      <SortSelections toggleSort={toggleSort} toggleUpgrades={toggleUpgrades} />
+      <SortSelections
+        toggleSort={toggleSort}
+        toggleUpgrades={toggleUpgrades}
+        isToggled={isToggled}
+      />
       <CardList
         color={color}
         sortOption={sortOption}
+        isToggled={isToggled}
         isUpgradeCards={isUpgradeCards}
       />
     </div>
