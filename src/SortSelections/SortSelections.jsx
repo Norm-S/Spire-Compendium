@@ -1,12 +1,13 @@
 import { sortOptions } from "../data";
 import SortButton from "./SortButton";
 
-const SortSelections = ({ toggleSort, toggleUpgrades }) => {
+const SortSelections = ({ toggleSort, toggleUpgrades, isToggled }) => {
   const selectionTabs = sortOptions.map((sortOption) => (
     <SortButton
       key={sortOption.key}
       sortOption={sortOption}
       toggleSort={toggleSort}
+      isToggled={isToggled}
     />
   ));
 

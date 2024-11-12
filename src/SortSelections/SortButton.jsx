@@ -1,11 +1,11 @@
 import { sortOptions } from "../data";
 
-const SortButton = ({ sortOption, toggleSort }) => {
-  const sort = sortOption.key;
-
+const SortButton = ({ sortOption, toggleSort, isToggled }) => {
   return (
     <li>
-      <button onClick={() => toggleSort(sort)}>{sortOption.display}</button>
+      <button onClick={() => toggleSort(sortOption.key)}>
+        {isToggled ? `${sortOption.display}▾` : `${sortOption.display}▴`}
+      </button>
     </li>
   );
 };
