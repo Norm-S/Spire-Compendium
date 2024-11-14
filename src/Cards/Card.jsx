@@ -1,6 +1,7 @@
 import useModal from "../hooks/useModal";
 
 const Card = ({
+  toggleUpgrades,
   isUpgradeCards,
   card: {
     id,
@@ -29,6 +30,14 @@ const Card = ({
           ) : (
             <img src={`src/${imageSrc}`} alt={id} onClick={openModal} />
           )}
+          <span>
+            <input
+              type="checkbox"
+              checked={isUpgradeCards}
+              onChange={() => toggleUpgrades()}
+            />
+            View Upgrade
+          </span>
         </div>
       )}
     </li>

@@ -36,6 +36,7 @@ const App = () => {
         color={color}
         sortOption={sortOption}
         isToggled={isToggled}
+        toggleUpgrades={toggleUpgrades}
         isUpgradeCards={isUpgradeCards}
       />
     </div>

@@ -1,7 +1,13 @@
 import Card from "./Card";
 import { ironclad, silent, defect, watcher, colorless, curses } from "../data";
 
-const CardList = ({ color, sortOption, isToggled, isUpgradeCards }) => {
+const CardList = ({
+  color,
+  sortOption,
+  isToggled,
+  toggleUpgrades,
+  isUpgradeCards,
+}) => {
   let cards;
 
   switch (color) {
@@ -67,7 +73,12 @@ const CardList = ({ color, sortOption, isToggled, isUpgradeCards }) => {
   }
 
   const cardListElements = cards.map((card) => (
-    <Card key={card.id} isUpgradeCards={isUpgradeCards} card={card} />
+    <Card
+      key={card.id}
+      toggleUpgrades={toggleUpgrades}
+      isUpgradeCards={isUpgradeCards}
+      card={card}
+    />
   ));
   return <ul className="card-list">{cardListElements}</ul>;
 };
