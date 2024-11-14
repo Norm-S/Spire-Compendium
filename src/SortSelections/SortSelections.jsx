@@ -1,7 +1,12 @@
 import { sortOptions } from "../data";
 import SortButton from "./SortButton";
 
-const SortSelections = ({ toggleSort, toggleUpgrades, isToggled }) => {
+const SortSelections = ({
+  toggleSort,
+  toggleUpgrades,
+  isToggled,
+  isUpgradeCards,
+}) => {
   const selectionTabs = sortOptions.map((sortOption) => (
     <SortButton
       key={sortOption.key}
@@ -16,7 +21,14 @@ const SortSelections = ({ toggleSort, toggleUpgrades, isToggled }) => {
       <h5 className="colors__header">Sort by:</h5>
       <hr />
       <ul className="sort-options">{selectionTabs}</ul>
-      <button onClick={() => toggleUpgrades()}>View Upgrade</button>
+      <span>
+        <input
+          type="checkbox"
+          checked={isUpgradeCards}
+          onChange={() => toggleUpgrades()}
+        />
+        View Upgrade
+      </span>
     </div>
   );
 };

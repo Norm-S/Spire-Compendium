@@ -24,12 +24,13 @@ const App = () => {
   const toggleUpgrades = () => setIsUpgradeCards(!isUpgradeCards);
 
   return (
-    <div className="app">
+    <div className="App">
       <ColorList toggleColor={toggleColor} />
       <SortSelections
         toggleSort={toggleSort}
         toggleUpgrades={toggleUpgrades}
         isToggled={isToggled}
+        isUpgradeCards={isUpgradeCards}
       />
       <CardList
         color={color}
