@@ -1,3 +1,5 @@
+import useModal from "../hooks/useModal";
+
 const Card = ({
   isUpgradeCards,
   card: {
@@ -10,13 +12,27 @@ const Card = ({
     upgradedImageSrc,
     keywords,
   },
-}) => (
-  <li className="card">
-    {isUpgradeCards && upgradedImageSrc ? (
-      <img src={`src/${upgradedImageSrc}`} alt={id} />
-    ) : (
-      <img src={`src/${imageSrc}`} alt={id} />
-    )}
-  </li>
-);
+}) => {
+  const { isOpen, openModal, closeModal, modalRef } = useModal();
+
+  return (
+    <li className="card">
+      {isUpgradeCards && upgradedImageSrc ? (
+        <img src={`src/${upgradedImageSrc}`} alt={id} onClick={openModal} />
+      ) : (
+        <img src={`src/${imageSrc}`} alt={id} onClick={openModal} />
+      )}
+      {isOpen && (
+        <div ref={modalRef} className="modal">
+          {isUpgradeCards && upgradedImageSrc ? (
+            <img src={`src/${upgradedImageSrc}`} alt={id} onClick={openModal} />
+          ) : (
+            <img src={`src/${imageSrc}`} alt={id} onClick={openModal} />
+          )}
+        </div>
+      )}
+    </li>
+  );
+};
+
 export default Card;
