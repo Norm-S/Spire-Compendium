@@ -1714,7 +1714,7 @@ export const defect = [
   {
     id: "Thunder Strike",
     rarity: "Rare",
-    type: "Skill",
+    type: "Attack",
     cost: 3,
     imageSrc: "assets/ThunderStrike.webp",
     upgradedCost: 3,
