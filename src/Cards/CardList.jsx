@@ -23,10 +23,10 @@ const CardList = ({
     case "purple":
       cards = [...watcher];
       break;
-    case "colorless":
+    case "gray":
       cards = [...colorless];
       break;
-    case "curses":
+    case "black":
       cards = [...curses];
   }
 

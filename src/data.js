@@ -3,8 +3,8 @@ export const toggleOptions = [
   { display: "Green", key: "green" },
   { display: "Blue", key: "blue" },
   { display: "Purple", key: "purple" },
-  { display: "Colorless", key: "colorless" },
-  { display: "Curses", key: "curses" },
+  { display: "Colorless", key: "gray" },
+  { display: "Curses", key: "black" },
 ];
 
 export const sortOptions = [

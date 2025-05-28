@@ -3,7 +3,12 @@ const Color = ({ toggle, toggleColor }) => {
 
   return (
     <li>
-      <button onClick={() => toggleColor(option)}>{toggle.display}</button>
+      <button
+        style={{ backgroundColor: `${option}` }}
+        onClick={() => toggleColor(option)}
+      >
+        {toggle.display}
+      </button>
     </li>
   );
 };
