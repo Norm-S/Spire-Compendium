@@ -9,7 +9,6 @@ const ColorList = ({ toggleColor }) => {
   return (
     <div className="colors">
       <h5 className="colors__header">Filter by:</h5>
-      <hr />
       <ul className="color-list">{ColorOptions}</ul>
     </div>
   );

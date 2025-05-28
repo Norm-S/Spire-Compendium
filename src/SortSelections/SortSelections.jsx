@@ -19,7 +19,6 @@ const SortSelections = ({
   return (
     <div className="sort-menu">
       <h5 className="colors__header">Sort by:</h5>
-      <hr />
       <ul className="sort-options">{selectionTabs}</ul>
       <span>
         <input
