@@ -1,3 +1,10 @@
+body {
+  background-image: linear-gradient(black, white);
+  background-image: url("./assets/Site-background-light.webp");
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
 li {
   list-style: none;
   margin: 0;
@@ -43,4 +50,50 @@ li {
 .modal img {
   width: 80%;
   height: 100%;
+}
+
+img.hidden {
+  display: none;
+}
+
+img.block {
+  display: block;
+}
+
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  background-color: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  font-weight: normal;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.8;
+  transition:
+    background-color 0.3s ease,
+    opacity 0.3s ease;
+  padding: 0;
+  line-height: 1;
+  z-index: 1;
+}
+
+.nav-button.left {
+  left: 1rem;
+}
+
+.nav-button.right {
+  right: 1rem;
+}
+
+.nav-button:hover {
+  background-color: rgba(255, 255, 255, 0.6);
+  opacity: 1;
 }

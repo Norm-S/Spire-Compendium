@@ -7,6 +7,10 @@ const CardList = ({
   isToggled,
   toggleUpgrades,
   isUpgradeCards,
+  handleImageIndex,
+  currentImageIndex,
+  handlePreviousClick,
+  handleNextClick,
 }) => {
   let cards;
 
@@ -47,13 +51,13 @@ const CardList = ({
   switch (sortOption) {
     case "rarity":
       rarityMap.sort((a, b) =>
-        isToggled ? b.value - a.value : a.value - b.value
+        isToggled ? b.value - a.value : a.value - b.value,
       );
       cards = rarityMap.map((card) => cards[card.i]);
       break;
     case "type":
       typeMap.sort((a, b) =>
-        isToggled ? b.value - a.value : a.value - b.value
+        isToggled ? b.value - a.value : a.value - b.value,
       );
       cards = typeMap.map((card) => cards[card.i]);
       break;
@@ -62,7 +66,7 @@ const CardList = ({
         ? cards.sort((a, b) =>
             isToggled
               ? b.upgradedCost - a.upgradedCost
-              : a.upgradedCost - b.upgradedCost
+              : a.upgradedCost - b.upgradedCost,
           )
         : cards.sort((a, b) => (isToggled ? b.cost - a.cost : a.cost - b.cost));
       break;
@@ -72,14 +76,20 @@ const CardList = ({
       if (isToggled) cards.reverse();
   }
 
-  const cardListElements = cards.map((card) => (
+  const cardListElements = cards.map((card, index, arr) => (
     <Card
       key={card.id}
       toggleUpgrades={toggleUpgrades}
       isUpgradeCards={isUpgradeCards}
       card={card}
+      arr={arr}
+      handleImageIndex={handleImageIndex}
+      currentImageIndex={currentImageIndex}
+      handlePreviousClick={handlePreviousClick}
+      handleNextClick={handleNextClick}
     />
   ));
+
   return <ul className="card-list">{cardListElements}</ul>;
 };
 

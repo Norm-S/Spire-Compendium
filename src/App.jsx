@@ -9,6 +9,7 @@ const App = () => {
   const [sortOption, setSortOption] = useState("rarity");
   const [isToggled, setIsToggled] = useState(false);
   const [isUpgradeCards, setIsUpgradeCards] = useState(false);
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const toggleColor = (selectedColor) => setColor(selectedColor);
 
@@ -22,6 +23,17 @@ const App = () => {
   };
 
   const toggleUpgrades = () => setIsUpgradeCards(!isUpgradeCards);
+
+  const handleImageIndex = (arr, id) =>
+    setCurrentImageIndex(arr.findIndex((card) => card.id === id));
+
+  const handlePreviousClick = (arr) =>
+    setCurrentImageIndex(
+      currentImageIndex === 0 ? arr.length - 1 : currentImageIndex - 1,
+    );
+
+  const handleNextClick = (arr) =>
+    setCurrentImageIndex((currentImageIndex + 1) % arr.length);
 
   return (
     <div className="App">
@@ -38,6 +50,10 @@ const App = () => {
         isToggled={isToggled}
         toggleUpgrades={toggleUpgrades}
         isUpgradeCards={isUpgradeCards}
+        handleImageIndex={handleImageIndex}
+        currentImageIndex={currentImageIndex}
+        handlePreviousClick={handlePreviousClick}
+        handleNextClick={handleNextClick}
       />
     </div>
   );
