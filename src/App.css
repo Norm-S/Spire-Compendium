@@ -3,6 +3,7 @@ body {
   background-image: url("./assets/Site-background-light.webp");
   background-size: 100%;
   background-repeat: no-repeat;
+  font-family: "Kreon", serif;
 }
 
 li {
