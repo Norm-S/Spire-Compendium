@@ -1,17 +1,32 @@
 import { toggleOptions } from "../data";
 
-const SortButton = ({ sortOption, toggleSort, isToggled, color }) => {
+const SortButton = ({
+  sortOption,
+  toggleSort,
+  isToggled,
+  activeColor,
+  activeSort,
+}) => {
   let background = toggleOptions.find(
-    (options) => options.key === color,
+    (options) => options.key === activeColor,
   ).background;
   return (
     <li>
-      <button
-        style={{ backgroundColor: `${background}` }}
-        onClick={() => toggleSort(sortOption.key)}
-      >
-        {isToggled ? `${sortOption.display}▾` : `${sortOption.display}▴`}
-      </button>
+      {sortOption.key === activeSort ? (
+        <button
+          style={{ color: `#ffd51a`, backgroundColor: `${background}` }}
+          onClick={() => toggleSort(sortOption.key)}
+        >
+          {isToggled ? `${sortOption.display}▾` : `${sortOption.display}▴`}
+        </button>
+      ) : (
+        <button
+          style={{ backgroundColor: `${background}` }}
+          onClick={() => toggleSort(sortOption.key)}
+        >
+          {isToggled ? `${sortOption.display}▾` : `${sortOption.display}▴`}
+        </button>
+      )}
     </li>
   );
 };

@@ -6,7 +6,8 @@ const SortSelections = ({
   toggleUpgrades,
   isToggled,
   isUpgradeCards,
-  color,
+  activeColor,
+  activeSort,
 }) => {
   const selectionTabs = sortOptions.map((sortOption) => (
     <SortButton
@@ -14,7 +15,8 @@ const SortSelections = ({
       sortOption={sortOption}
       toggleSort={toggleSort}
       isToggled={isToggled}
-      color={color}
+      activeColor={activeColor}
+      activeSort={activeSort}
     />
   ));
 

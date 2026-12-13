@@ -43,7 +43,8 @@ const App = () => {
         toggleUpgrades={toggleUpgrades}
         isToggled={isToggled}
         isUpgradeCards={isUpgradeCards}
-        color={color}
+        activeColor={color}
+        activeSort={sortOption}
       />
       <CardList
         color={color}
