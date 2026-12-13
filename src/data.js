@@ -3460,9 +3460,9 @@ export const curses = [
     rarity: "Starter",
     type: "Curse",
     cost: -3,
-    imageSrc: "assets/Ascender%27s_Bane.webp",
+    imageSrc: "assets/Ascenders_Bane.webp",
     upgradedCost: -3,
-    upgradedImageSrc: "assets/Ascender%27s_Bane.webp",
+    upgradedImageSrc: "assets/Ascenders_Bane.webp",
     keywords: ["Unplayable", "Ethereal"],
   },
   {
