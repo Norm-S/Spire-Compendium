@@ -37,7 +37,7 @@ const App = () => {
 
   return (
     <div className="App">
-      <ColorList toggleColor={toggleColor} />
+      <ColorList toggleColor={toggleColor} activeColor={color} />
       <SortSelections
         toggleSort={toggleSort}
         toggleUpgrades={toggleUpgrades}

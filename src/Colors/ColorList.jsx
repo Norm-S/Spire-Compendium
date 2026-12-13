@@ -1,9 +1,14 @@
 import Color from "./Color";
 import { toggleOptions } from "../data";
 
-const ColorList = ({ toggleColor }) => {
+const ColorList = ({ toggleColor, activeColor }) => {
   const ColorOptions = toggleOptions.map((toggle) => (
-    <Color key={toggle.key} toggle={toggle} toggleColor={toggleColor} />
+    <Color
+      key={toggle.key}
+      toggle={toggle}
+      toggleColor={toggleColor}
+      activeColor={activeColor}
+    />
   ));
 
   return (

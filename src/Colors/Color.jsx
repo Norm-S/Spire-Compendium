@@ -1,15 +1,24 @@
-const Color = ({ toggle, toggleColor }) => {
+const Color = ({ toggle, toggleColor, activeColor }) => {
   const option = toggle.key;
-  const backgroundColor = toggle.background;
+  const background = toggle.background;
 
   return (
     <li>
-      <button
-        style={{ backgroundColor: `${backgroundColor}` }}
-        onClick={() => toggleColor(option)}
-      >
-        {toggle.display}
-      </button>
+      {option === activeColor ? (
+        <button
+          style={{ color: `#ffd51a`, backgroundColor: `${background}` }}
+          onClick={() => toggleColor(option)}
+        >
+          {toggle.display}
+        </button>
+      ) : (
+        <button
+          style={{ backgroundColor: `${background}` }}
+          onClick={() => toggleColor(option)}
+        >
+          {toggle.display}
+        </button>
+      )}
     </li>
   );
 };
