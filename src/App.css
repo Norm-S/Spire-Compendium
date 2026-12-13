@@ -3,6 +3,11 @@ body {
   background-image: url("./assets/Site-background-light.webp");
   background-size: 100%;
   background-repeat: no-repeat;
+  color: #ffd51a;
+}
+
+button {
+  color: #ffd51a;
 }
 
 li {

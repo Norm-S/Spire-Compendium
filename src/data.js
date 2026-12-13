@@ -1,10 +1,10 @@
 export const toggleOptions = [
-  { display: "Red", key: "red" },
-  { display: "Green", key: "green" },
-  { display: "Blue", key: "blue" },
-  { display: "Purple", key: "purple" },
-  { display: "Colorless", key: "gray" },
-  { display: "Curses", key: "black" },
+  { display: "Red", key: "red", background: "#af4b4a" },
+  { display: "Green", key: "green", background: "#5b924e" },
+  { display: "Blue", key: "blue", background: "#4478a0" },
+  { display: "Purple", key: "purple", background: "#734e92" },
+  { display: "Colorless", key: "gray", background: "#7c7c7c" },
+  { display: "Curses", key: "black", background: "#363437" },
 ];
 
 export const sortOptions = [
