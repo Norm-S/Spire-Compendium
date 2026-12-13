@@ -22,14 +22,26 @@ const SortSelections = ({
     <div className="sort-menu">
       <h5 className="colors__header">Sort by:</h5>
       <ul className="sort-options">{selectionTabs}</ul>
-      <span>
-        <input
-          type="checkbox"
-          checked={isUpgradeCards}
-          onChange={() => toggleUpgrades()}
-        />
-        View Upgrade
-      </span>
+      {isUpgradeCards ? (
+        <span style={{ color: `#ffd51a` }}>
+          <input
+            style={{ accentColor: `#ffd51a` }}
+            type="checkbox"
+            checked={isUpgradeCards}
+            onChange={() => toggleUpgrades()}
+          />
+          View Upgrade
+        </span>
+      ) : (
+        <span>
+          <input
+            type="checkbox"
+            checked={isUpgradeCards}
+            onChange={() => toggleUpgrades()}
+          />
+          View Upgrade
+        </span>
+      )}
     </div>
   );
 };

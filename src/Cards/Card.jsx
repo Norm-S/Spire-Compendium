@@ -70,14 +70,26 @@ const Card = ({
           >
             &gt;
           </button>
-          <span>
-            <input
-              type="checkbox"
-              checked={isUpgradeCards}
-              onChange={() => toggleUpgrades()}
-            />
-            View Upgrade
-          </span>
+          {isUpgradeCards ? (
+            <span style={{ color: `#ffd51a` }}>
+              <input
+                style={{ accentColor: `#ffd51a` }}
+                type="checkbox"
+                checked={isUpgradeCards}
+                onChange={() => toggleUpgrades()}
+              />
+              View Upgrade
+            </span>
+          ) : (
+            <span>
+              <input
+                type="checkbox"
+                checked={isUpgradeCards}
+                onChange={() => toggleUpgrades()}
+              />
+              View Upgrade
+            </span>
+          )}
         </div>
       )}
     </li>
