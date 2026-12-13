@@ -1,9 +1,15 @@
-import { sortOptions } from "../data";
+import { toggleOptions } from "../data";
 
-const SortButton = ({ sortOption, toggleSort, isToggled }) => {
+const SortButton = ({ sortOption, toggleSort, isToggled, color }) => {
+  let background = toggleOptions.find(
+    (options) => options.key === color,
+  ).background;
   return (
     <li>
-      <button onClick={() => toggleSort(sortOption.key)}>
+      <button
+        style={{ backgroundColor: `${background}` }}
+        onClick={() => toggleSort(sortOption.key)}
+      >
         {isToggled ? `${sortOption.display}▾` : `${sortOption.display}▴`}
       </button>
     </li>
