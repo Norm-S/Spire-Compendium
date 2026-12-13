@@ -24,7 +24,7 @@ const SortButton = ({
           style={{ backgroundColor: `${background}` }}
           onClick={() => toggleSort(sortOption.key)}
         >
-          {isToggled ? `${sortOption.display}▾` : `${sortOption.display}▴`}
+          {`${sortOption.display}▴`}
         </button>
       )}
     </li>
