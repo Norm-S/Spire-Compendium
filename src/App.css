@@ -49,6 +49,8 @@ li {
 }
 
 .modal img {
+  margin-left: auto;
+  margin-right: auto;
   width: 80%;
   height: 100%;
 }
