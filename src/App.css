@@ -1,6 +1,6 @@
 body {
   background-image: linear-gradient(black, white);
-  background-image: url("./assets/Site-background-light.webp");
+  background-image: url("../Site-background-light.webp");
   background-size: 100%;
   background-repeat: no-repeat;
   font-family: "Kreon", serif;

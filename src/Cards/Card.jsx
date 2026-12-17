@@ -1,5 +1,7 @@
 import useModal from "../hooks/useModal";
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 const Card = ({
   toggleUpgrades,
   isUpgradeCards,
@@ -25,7 +27,7 @@ const Card = ({
     <li className="card">
       {isUpgradeCards && upgradedImageSrc ? (
         <img
-          src={`src/${upgradedImageSrc}`}
+          src={`${BASE_URL}${upgradedImageSrc}`}
           alt={id}
           onClick={() => {
             handleImageIndex(arr, id);
@@ -34,7 +36,7 @@ const Card = ({
         />
       ) : (
         <img
-          src={`src/${imageSrc}`}
+          src={`${BASE_URL}${imageSrc}`}
           alt={id}
           onClick={() => {
             handleImageIndex(arr, id);
@@ -55,8 +57,8 @@ const Card = ({
             <img
               src={
                 isUpgradeCards && card.upgradedImageSrc
-                  ? `src/${card.upgradedImageSrc}`
-                  : `src/${card.imageSrc}`
+                  ? `${BASE_URL}${card.upgradedImageSrc}`
+                  : `${BASE_URL}${card.imageSrc}`
               }
               alt={card.id}
               className={currentImageIndex === i ? "block" : "hidden"}
